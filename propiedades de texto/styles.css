@@ -1,0 +1,20 @@
+p {
+    color: red;
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: lighter;
+}
+
+.title {
+    color: chartreuse;
+
+}
+
+li {
+    color: aquamarine;
+    font-size: 20px;
+}
+
+.faltante {
+    color: blue;
+}
